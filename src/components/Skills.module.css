@@ -1,0 +1,59 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+.card {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  padding: 1.25rem;
+  background: var(--ifm-background-surface-color);
+}
+.title {
+  margin-bottom: 0.25rem;
+  color: var(--ifm-color-primary);
+}
+.summary {
+  font-size: 0.92rem;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 0.75rem;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+.chip {
+  font-size: 0.78rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--ifm-color-primary-lightest);
+  color: var(--ifm-color-primary-darkest);
+  margin: 0;
+}
+[data-theme='dark'] .chip {
+  background: rgba(169, 147, 230, 0.18);
+  color: var(--ifm-color-primary-lightest);
+}
+.highlights {
+  padding-left: 0;
+  list-style: none;
+  margin: 0;
+}
+.highlights li {
+  font-size: 0.92rem;
+  margin-bottom: 0.55rem;
+}
+.company {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ifm-color-emphasis-600);
+  margin-right: 0.4rem;
+}

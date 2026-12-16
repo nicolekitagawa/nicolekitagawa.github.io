@@ -56,6 +56,7 @@ const config: Config = {
           position: 'left',
           label: 'Writing samples',
         },
+        {to: '/#skills', label: 'Skills', position: 'left'},
         {href: RESUME, label: 'Resume', position: 'left'},
         {href: 'mailto:nicole27nguyen@gmail.com', label: 'Contact', position: 'right'},
       ],

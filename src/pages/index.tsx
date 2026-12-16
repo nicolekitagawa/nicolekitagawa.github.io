@@ -1,7 +1,9 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import Heading from '@theme/Heading';
 import SampleList from '@site/src/components/SampleList';
+import Skills from '@site/src/components/Skills';
 import styles from './index.module.css';
 
 export default function Home(): React.JSX.Element {
@@ -23,7 +25,11 @@ export default function Home(): React.JSX.Element {
         </div>
       </header>
       <main className="container margin-vert--lg">
-        <h2>Writing samples</h2>
+        <Heading as="h2" id="skills">Skills</Heading>
+        <Skills />
+        <Heading as="h2" id="samples" className="margin-top--xl">
+          Writing samples
+        </Heading>
         <SampleList />
         <h2 className="margin-top--xl">Contact me</h2>
         <p>
