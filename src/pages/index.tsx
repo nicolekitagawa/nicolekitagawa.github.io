@@ -25,12 +25,14 @@ export default function Home(): React.JSX.Element {
         </div>
       </header>
       <main className="container margin-vert--lg">
-        <Heading as="h2" id="skills">Skills</Heading>
-        <Skills />
-        <Heading as="h2" id="samples" className="margin-top--xl">
+        <Heading as="h2" id="samples">
           Writing samples
         </Heading>
         <SampleList />
+        <Heading as="h2" id="skills" className="margin-top--xl">
+          Skills
+        </Heading>
+        <Skills />
         <h2 className="margin-top--xl">Contact me</h2>
         <p>
           Email me at <Link href="mailto:nicole27nguyen@gmail.com">nicole27nguyen@gmail.com</Link>.

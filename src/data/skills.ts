@@ -38,6 +38,16 @@ export const skills: Skill[] = [
     ],
   },
   {
+    title: 'Information architecture and content strategy',
+    summary: 'Organizing docs around what readers are trying to do, and measuring whether it works.',
+    tools: ['Information architecture', 'Metrics-driven prioritization', 'User research'],
+    highlights: [
+      {company: 'Glean', text: 'Rebuilt the admin guide into task-based learning paths, resolving a standing customer complaint about missing context.'},
+      {company: 'C3 AI', text: 'Instrumented per-topic feedback and usage metrics and turned them into a prioritized doc backlog.'},
+      {company: 'C3 AI', text: 'C3 AI Helm Chart Overview and Installation, an overview that orients readers before they start.', href: SAMPLE.helm},
+    ],
+  },
+  {
     title: 'AI tooling',
     summary: 'Using AI to draft faster and find gaps, with a human fact-check on everything.',
     tools: ['MCP servers', 'AI agent skills', 'AI-assisted drafting'],
@@ -48,13 +58,13 @@ export const skills: Skill[] = [
     ],
   },
   {
-    title: 'Information architecture and content strategy',
-    summary: 'Organizing docs around what readers are trying to do, and measuring whether it works.',
-    tools: ['Information architecture', 'Metrics-driven prioritization', 'User research'],
+    title: 'UI text and in-product help',
+    summary: 'Helping people in the moment, right inside the product.',
+    tools: ['UI strings', 'Error messages', 'Tooltips', 'Guided help'],
     highlights: [
-      {company: 'Glean', text: 'Rebuilt the admin guide into task-based learning paths, resolving a standing customer complaint about missing context.'},
-      {company: 'C3 AI', text: 'Instrumented per-topic feedback and usage metrics and turned them into a prioritized doc backlog.'},
-      {company: 'C3 AI', text: 'C3 AI Helm Chart Overview and Installation, an overview that orients readers before they start.', href: SAMPLE.helm},
+      {company: 'Splunk', text: 'Partnered with design and UX on tooltips, guided help, alerts, and error messages.'},
+      {company: 'Glean', text: 'Contribute to the platform UI text repository alongside the docs.'},
+      {company: 'C3 AI', text: 'Use the Workload Dashboard, a reference for a product UI.', href: SAMPLE.workload},
     ],
   },
   {
@@ -66,16 +76,6 @@ export const skills: Skill[] = [
       {company: 'C3 AI', text: 'Install and Set Up Istio for C3 Agentic AI.', href: SAMPLE.istio},
       {company: 'C3 AI', text: 'Create Secrets for Installation and Deployment.', href: SAMPLE.secrets},
       {company: 'Splunk', text: 'About the Splunk Secure Gateway security process.', href: SAMPLE.secureGateway},
-    ],
-  },
-  {
-    title: 'UI text and in-product help',
-    summary: 'Helping people in the moment, right inside the product.',
-    tools: ['UI strings', 'Error messages', 'Tooltips', 'Guided help'],
-    highlights: [
-      {company: 'Splunk', text: 'Partnered with design and UX on tooltips, guided help, alerts, and error messages.'},
-      {company: 'Glean', text: 'Contribute to the platform UI text repository alongside the docs.'},
-      {company: 'C3 AI', text: 'Use the Workload Dashboard, a reference for a product UI.', href: SAMPLE.workload},
     ],
   },
   {
