@@ -2,7 +2,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-const RESUME = 'https://drive.google.com/file/d/19oSkIc31pgIExvpSpAkL6d0IR453rBL8/view';
+const RESUME = 'pathname:///Nicole_Kitagawa_Resume.pdf';
 
 const config: Config = {
   title: 'Nicole Kitagawa',
