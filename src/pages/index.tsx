@@ -15,7 +15,7 @@ export default function Home(): React.JSX.Element {
         <div className="container">
           <h1 className={styles.title}>Nicole Kitagawa</h1>
           <p className={styles.subtitle}>
-            I'm a senior technical writer with 8+ years of experience. clCurrently, I own the documentation for Glean's flagship AI
+            I'm a senior technical writer with 8+ years of experience. Currently, I own the documentation for Glean's flagship AI
             harness and administration guide, and contribute to the team's agentic and
             automated tooling. Before that, I wrote for developers, users, and
             administrators at C3 AI and Splunk.
