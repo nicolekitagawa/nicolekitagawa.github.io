@@ -13,8 +13,12 @@ export default function Home(): React.JSX.Element {
         <div className="container">
           <h1 className={styles.title}>Hi, I'm Nicole Kitagawa.</h1>
           <p className={styles.subtitle}>
-            I'm a proactive, detailed, and learning-obsessed technical writer. I write
-            documentation and UI text for software products.
+            I'm a senior technical writer with 8+ years of turning complex enterprise
+            software into clear docs and UI text, from API references and developer guides
+            to admin guides and in-product help. These days I own the documentation for
+            Glean's flagship AI harness. Before that, I wrote for developers at C3 AI and
+            spent seven years at Splunk, growing from Technical Writer to Senior Staff
+            Technical Writer.
           </p>
         </div>
       </header>
