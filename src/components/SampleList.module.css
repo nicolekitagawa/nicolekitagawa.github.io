@@ -1,8 +1,19 @@
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
   gap: 1.25rem;
   margin: 1.5rem 0;
+}
+/* Equal-width cards: two per row on tablets, three on desktop. */
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 997px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 .card {
   border: 1px solid var(--site-border);
@@ -10,7 +21,30 @@
   padding: 1.25rem 1.25rem 0.5rem;
   background: var(--ifm-background-surface-color);
 }
+.subheading {
+  margin: 1.5rem 0 0;
+  font-size: 1.15rem;
+}
+.subheading + .grid {
+  margin-top: 0.85rem;
+}
+.featured {
+  border-top: 4px solid var(--ifm-color-primary);
+}
+.featuredTitle {
+  margin-bottom: 0.4rem;
+  font-size: 1.2rem;
+}
+.company {
+  margin-bottom: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--site-muted);
+}
 .type {
+  font-size: 1.25rem;
   margin-bottom: 0.25rem;
   color: var(--site-accent);
 }

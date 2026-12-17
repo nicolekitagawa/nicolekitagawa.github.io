@@ -1,0 +1,151 @@
+.resume {
+  max-width: 54rem;
+}
+.printHeader {
+  display: none;
+}
+.print {
+  padding: 0.5rem 1.1rem;
+  border: 1.5px solid var(--ifm-color-primary);
+  border-radius: 999px;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-color-primary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.print:hover,
+.print:focus-visible {
+  background: var(--ifm-color-primary);
+  color: var(--ifm-background-color);
+}
+.name {
+  font-weight: 700;
+}
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  color: var(--site-muted);
+}
+.details {
+  margin-top: 0.9rem;
+}
+.details summary {
+  padding: 0.6rem 0;
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+.heading {
+  margin-top: 2rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--site-border);
+}
+.entry {
+  margin-bottom: 1.75rem;
+}
+.entryHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+}
+.entryTitle {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--site-accent);
+}
+.dates {
+  color: var(--site-muted);
+}
+.role {
+  margin-bottom: 0.5rem;
+  font-style: italic;
+}
+.entry li {
+  margin-bottom: 0.35rem;
+}
+.skills {
+  margin: 0;
+}
+.skills > div {
+  margin-bottom: 0.75rem;
+}
+.skills dt {
+  font-weight: 600;
+}
+.skills dd {
+  margin: 0;
+}
+
+@media print {
+  .resume {
+    max-width: none;
+    padding: 0;
+    font-size: 8.5pt;
+    line-height: 1.25;
+  }
+  .print,
+  .details summary {
+    display: none;
+  }
+  .details {
+    margin-top: 0;
+  }
+  .printHeader {
+    display: block;
+  }
+  .resume p,
+  .entry {
+    margin-bottom: 0.3rem;
+  }
+  .resume ul {
+    margin-bottom: 0.3rem;
+    padding-left: 1.1rem;
+  }
+  .name {
+    font-size: 18pt;
+    margin-bottom: 0.1rem;
+  }
+  .heading {
+    margin: 0.5rem 0 0.3rem;
+    padding-bottom: 0.1rem;
+    font-size: 12pt;
+    break-after: avoid;
+  }
+  .entryTitle {
+    font-size: 10.5pt;
+  }
+  .entryHeader {
+    break-after: avoid;
+  }
+  .entry li {
+    margin-bottom: 0.05rem;
+    break-inside: avoid;
+  }
+  .skills > div {
+    margin-bottom: 0.1rem;
+  }
+  .skills dt,
+  .skills dd {
+    display: inline;
+  }
+  .skills dt::after {
+    content: ': ';
+  }
+}
+
+/* "Print or save as PDF" prints the resume alone, without the rest of the homepage. */
+@media print {
+  :global(html[data-print='resume'] header),
+  :global(html[data-print='resume'] main > *:not([data-resume])) {
+    display: none;
+  }
+  :global(html[data-print='resume'] main) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}

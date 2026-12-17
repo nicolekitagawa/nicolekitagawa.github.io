@@ -1,0 +1,47 @@
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--site-border);
+  background: var(--ifm-background-surface-color);
+}
+.links {
+  display: flex;
+  gap: 2rem;
+  height: var(--ifm-navbar-height);
+}
+.links a {
+  display: flex;
+  align-items: center;
+  border-block: 3px solid transparent;
+  color: var(--ifm-font-color-base);
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+.links a:hover {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+.links a:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: -2px;
+}
+.links a[aria-current] {
+  border-bottom-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+/* On phones, spread the links evenly across the bar. */
+@media (max-width: 576px) {
+  .links {
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: clamp(0.85rem, 4vw, 1rem);
+  }
+}
+@media print {
+  .bar {
+    display: none;
+  }
+}

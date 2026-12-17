@@ -2,12 +2,10 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-const RESUME = 'pathname:///Nicole_Kitagawa_Resume.pdf';
-
 const config: Config = {
   title: 'Nicole Kitagawa',
   tagline: 'Technical writer for software products',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.png',
 
   future: {
     v4: true,
@@ -41,6 +39,7 @@ const config: Config = {
   ],
 
   themeConfig: {
+    image: 'img/social-card.png',
     colorMode: {
       disableSwitch: true,
       respectPrefersColorScheme: true,
@@ -52,7 +51,7 @@ const config: Config = {
           title: 'Portfolio',
           items: [
             {label: 'Writing samples', to: '/#samples'},
-            {label: 'Resume', href: RESUME},
+            {label: 'Resume', to: '/#resume'},
           ],
         },
         {

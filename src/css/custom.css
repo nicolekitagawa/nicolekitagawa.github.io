@@ -52,3 +52,23 @@ html[data-theme='dark'] {
     scroll-behavior: smooth;
   }
 }
+
+/* Print in black on white, even for visitors using dark mode. */
+@media print {
+  :root,
+  html[data-theme='dark'] {
+    --ifm-background-color: #fff;
+    --ifm-font-color-base: #000;
+    --ifm-heading-color: #000;
+    --ifm-color-primary: #1f5f99;
+    --site-accent: #000;
+    --site-muted: #333;
+    --site-border: #999;
+  }
+  footer {
+    display: none;
+  }
+  @page {
+    margin: 0.5in;
+  }
+}

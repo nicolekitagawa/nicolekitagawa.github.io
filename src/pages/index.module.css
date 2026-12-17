@@ -1,3 +1,7 @@
+/* The banner sizes below depend on this area's width. */
+.content {
+  container-type: inline-size;
+}
 .hero {
   position: relative;
   padding: 5rem 0 4rem;
@@ -24,44 +28,22 @@
   max-width: 40rem;
   color: var(--ifm-font-color-base);
 }
-.jumpLinks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.75rem;
-}
-.jumpLinks a {
-  padding: 0.55rem 1.2rem;
-  border: 1.5px solid var(--ifm-color-primary);
-  border-radius: 999px;
-  background: var(--ifm-background-surface-color);
-  color: var(--ifm-color-primary);
-  font-weight: 600;
-  transition: background-color 0.15s, color 0.15s;
-}
-.jumpLinks a:hover,
-.jumpLinks a:focus-visible {
-  background: var(--ifm-color-primary);
-  color: var(--ifm-background-color);
-  text-decoration: none;
-}
-.jumpLinks a:focus-visible {
-  outline: 2px solid var(--ifm-color-primary);
-  outline-offset: 3px;
+.main {
+  margin-block: 2rem;
 }
 
-/* On mid-size screens, shrink the intro and artwork so they fit side by side. */
-@media (max-width: 1279px) {
+/* When the content is mid-size, shrink the intro and artwork so they fit side by side. */
+@container (max-width: 1439px) {
   .hero::before {
-    background-size: 48vw auto;
+    background-size: 48cqw auto;
   }
   .subtitle {
-    max-width: 46vw;
+    max-width: min(40rem, 46cqw);
   }
 }
 
-/* On phones, the artwork sits below the intro. */
-@media (max-width: 768px) {
+/* When it's phone-size, the artwork sits below the intro. */
+@container (max-width: 768px) {
   .hero {
     padding: 3rem 0 17rem;
   }

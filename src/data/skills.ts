@@ -84,8 +84,8 @@ export const skills: Skill[] = [
       {company: 'Glean', text: 'Contribute to the platform UI text repository alongside the docs.'},
     ],
     samples: [
-      {company: 'Splunk', title: 'Use the Workload Dashboard', href: SAMPLE.workload},
-      {company: 'Splunk', title: 'Use the Health Dashboard', href: SAMPLE.health},
+      {company: 'Splunk', title: 'Use the Workload dashboard', href: SAMPLE.workload},
+      {company: 'Splunk', title: 'Use the Health dashboard', href: SAMPLE.health},
     ],
   },
   {
@@ -93,11 +93,12 @@ export const skills: Skill[] = [
     summary: 'Explaining access control, authentication, and infrastructure clearly and accurately.',
     tools: ['Access control', 'Authentication and IdP', 'Kubernetes and Helm', 'Cloud resources'],
     highlights: [
-      {company: 'C3 AI', text: 'Documented access control, authentication, IdP configuration, and infrastructure deployment.'},
+      {company: 'C3 AI', text: 'Documented access control, authentication, and IdP configuration.'},
+      {company: 'C3 AI', text: 'Documented infrastructure deployment, cluster architecture, and cloud resource management with engineering, product, and field teams.'},
     ],
     samples: [
       {company: 'C3 AI', title: 'Generate an Access Token', href: SAMPLE.accessToken},
-      {company: 'C3 AI', title: 'Install and Set Up Istio for C3 Agentic AI', href: SAMPLE.istio},
+      {company: 'C3 AI', title: 'Install and Set Up Istio for C3 Agentic AI Platform', href: SAMPLE.istio},
       {company: 'C3 AI', title: 'Create Secrets for Installation and Deployment', href: SAMPLE.secrets},
       {company: 'Splunk', title: 'About the Splunk Secure Gateway security process', href: SAMPLE.secureGateway},
     ],
@@ -109,7 +110,7 @@ export const skills: Skill[] = [
     highlights: [
       {company: 'Splunk', text: 'Led multi-writer documentation projects for product launches, setting scope, priorities, and review cadence.'},
       {company: 'C3 AI', text: 'Mentored three new writers on docs-as-code workflows and developer documentation.'},
-      {company: 'Splunk', text: 'Grew from Technical Writer to Senior Staff Technical Writer over seven years.'},
+      {company: 'Splunk', text: 'Grew from Technical Writer to Senior Staff Technical Writer in under seven years.'},
     ],
   },
 ];
