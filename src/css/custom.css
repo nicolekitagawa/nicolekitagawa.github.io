@@ -1,21 +1,54 @@
+/* Colors inspired by the painting "Within Reach": cream canvas, orange, olive, and sky blue. */
 :root {
-  --ifm-color-primary: #6b4fbb;
-  --ifm-color-primary-dark: #5f45aa;
-  --ifm-color-primary-darker: #5941a1;
-  --ifm-color-primary-darkest: #493585;
-  --ifm-color-primary-light: #7a61c3;
-  --ifm-color-primary-lighter: #8269c6;
-  --ifm-color-primary-lightest: #ece7f8;
+  --ifm-color-primary: #1f5f99;
+  --ifm-color-primary-dark: #1c568a;
+  --ifm-color-primary-darker: #1a5182;
+  --ifm-color-primary-darkest: #16436b;
+  --ifm-color-primary-light: #2268a8;
+  --ifm-color-primary-lighter: #246db0;
+  --ifm-color-primary-lightest: #2a7dca;
   --ifm-code-font-size: 95%;
   --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --ifm-background-color: #fbf5ea;
+  --ifm-background-surface-color: #fffcf6;
+  --ifm-navbar-background-color: #fbf5ea;
+  --ifm-footer-background-color: #f3e7d5;
+  --ifm-font-color-base: #2e2a24;
+  --ifm-heading-color: #2e2a24;
+
+  --site-accent: #a5450c;
+  --site-muted: #625a4e;
+  --site-border: #e3d5bf;
+  --site-chip-background: #e8e9bd;
+  --site-chip-text: #454c17;
 }
 
-[data-theme='dark'] {
-  --ifm-color-primary: #a993e6;
-  --ifm-color-primary-dark: #9a80e1;
-  --ifm-color-primary-darker: #9277df;
-  --ifm-color-primary-darkest: #7a5ad7;
-  --ifm-color-primary-light: #b8a6eb;
-  --ifm-color-primary-lighter: #c0afed;
-  --ifm-color-primary-lightest: #d7ccf3;
+html[data-theme='dark'] {
+  --ifm-color-primary: #8fc1ea;
+  --ifm-color-primary-dark: #73b2e5;
+  --ifm-color-primary-darker: #65aae2;
+  --ifm-color-primary-darkest: #3b93da;
+  --ifm-color-primary-light: #abd0ef;
+  --ifm-color-primary-lighter: #b9d8f2;
+  --ifm-color-primary-lightest: #e3eff9;
+
+  --ifm-background-color: #1e1b17;
+  --ifm-background-surface-color: #28241f;
+  --ifm-navbar-background-color: #1e1b17;
+  --ifm-footer-background-color: #28241f;
+  --ifm-font-color-base: #f3e7d5;
+  --ifm-heading-color: #f8eddb;
+
+  --site-accent: #f7ac62;
+  --site-muted: #c6b9a5;
+  --site-border: #453d33;
+  --site-chip-background: #3d4120;
+  --site-chip-text: #e0e2a4;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }

@@ -15,11 +15,16 @@ export default function Home(): React.JSX.Element {
         <div className="container">
           <h1 className={styles.title}>Nicole Kitagawa</h1>
           <p className={styles.subtitle}>
-            I'm a senior technical writer with 8+ years of experience. Currently, I own the documentation for Glean's flagship AI
+            I'm a technical writer with 8+ years of experience. Currently, I own the documentation for Glean's flagship AI
             harness and administration guide, and contribute to the team's agentic and
             automated tooling. Before that, I wrote for developers, users, and
             administrators at C3 AI and Splunk.
           </p>
+          <nav className={styles.jumpLinks} aria-label="On this page">
+            <a href="#samples">Writing samples</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact me</a>
+          </nav>
         </div>
       </header>
       <main className="container margin-vert--lg">
@@ -31,7 +36,9 @@ export default function Home(): React.JSX.Element {
           Skills
         </Heading>
         <Skills />
-        <h2 className="margin-top--xl">Contact me</h2>
+        <Heading as="h2" id="contact" className="margin-top--xl">
+          Contact me
+        </Heading>
         <p>
           Email me at <Link href="mailto:nicole27nguyen@gmail.com">nicole27nguyen@gmail.com</Link>.
         </p>

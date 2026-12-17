@@ -5,18 +5,18 @@
   margin: 1.5rem 0;
 }
 .card {
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--site-border);
   border-radius: 12px;
   padding: 1.25rem;
   background: var(--ifm-background-surface-color);
 }
 .title {
   margin-bottom: 0.25rem;
-  color: var(--ifm-color-primary);
+  color: var(--site-accent);
 }
 .summary {
   font-size: 0.92rem;
-  color: var(--ifm-color-emphasis-700);
+  color: var(--site-muted);
   margin-bottom: 0.75rem;
 }
 .tools {
@@ -31,13 +31,9 @@
   font-size: 0.78rem;
   padding: 0.15rem 0.6rem;
   border-radius: 999px;
-  background: var(--ifm-color-primary-lightest);
-  color: var(--ifm-color-primary-darkest);
+  background: var(--site-chip-background);
+  color: var(--site-chip-text);
   margin: 0;
-}
-[data-theme='dark'] .chip {
-  background: rgba(169, 147, 230, 0.18);
-  color: var(--ifm-color-primary-lightest);
 }
 .highlights {
   padding-left: 0;
@@ -54,6 +50,20 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--ifm-color-emphasis-600);
+  color: var(--site-muted);
   margin-right: 0.4rem;
+}
+.samples {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--site-border);
+}
+.samples summary {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+  cursor: pointer;
+}
+.samples ul {
+  margin-top: 0.6rem;
 }

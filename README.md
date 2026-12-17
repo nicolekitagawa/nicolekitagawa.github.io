@@ -4,7 +4,7 @@ Nicole Kitagawa's writing portfolio, built with [Docusaurus](https://docusaurus.
 
 - Homepage: `src/pages/index.tsx`
 - Sample links: `src/data/samples.ts`
-- Full writing samples: `docs/`
+- Unused for now: `docs/` and `sidebars.ts` (the docs plugin is off in `docusaurus.config.ts`)
 
 ```bash
 npm ci

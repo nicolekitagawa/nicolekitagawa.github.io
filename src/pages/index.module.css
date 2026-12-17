@@ -1,9 +1,19 @@
 .hero {
+  position: relative;
   padding: 5rem 0 4rem;
-  background: linear-gradient(135deg, var(--ifm-color-primary-lightest) 0%, transparent 70%);
+  overflow: hidden;
 }
-[data-theme='dark'] .hero {
-  background: linear-gradient(135deg, rgba(120, 90, 200, 0.25) 0%, transparent 70%);
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('/img/banner.svg') no-repeat right center / auto 100%;
+}
+.hero > * {
+  position: relative;
+}
+[data-theme='dark'] .hero::before {
+  opacity: 0.8;
 }
 .title {
   font-size: clamp(2.2rem, 5vw, 3.4rem);
@@ -12,5 +22,55 @@
 .subtitle {
   font-size: 1.25rem;
   max-width: 40rem;
-  color: var(--ifm-color-emphasis-800);
+  color: var(--ifm-font-color-base);
+}
+.jumpLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+.jumpLinks a {
+  padding: 0.55rem 1.2rem;
+  border: 1.5px solid var(--ifm-color-primary);
+  border-radius: 999px;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  transition: background-color 0.15s, color 0.15s;
+}
+.jumpLinks a:hover,
+.jumpLinks a:focus-visible {
+  background: var(--ifm-color-primary);
+  color: var(--ifm-background-color);
+  text-decoration: none;
+}
+.jumpLinks a:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+}
+
+/* On mid-size screens, shrink the intro and artwork so they fit side by side. */
+@media (max-width: 1279px) {
+  .hero::before {
+    background-size: 48vw auto;
+  }
+  .subtitle {
+    max-width: 46vw;
+  }
+}
+
+/* On phones, the artwork sits below the intro. */
+@media (max-width: 768px) {
+  .hero {
+    padding: 3rem 0 17rem;
+  }
+  .hero::before {
+    top: auto;
+    height: 16rem;
+    background-size: auto 100%;
+  }
+  .subtitle {
+    max-width: none;
+  }
 }

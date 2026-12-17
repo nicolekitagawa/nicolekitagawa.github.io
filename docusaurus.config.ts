@@ -31,10 +31,7 @@ const config: Config = {
     [
       'classic',
       {
-        docs: {
-          routeBasePath: 'samples',
-          sidebarPath: './sidebars.ts',
-        },
+        docs: false,
         blog: false,
         theme: {
           customCss: './src/css/custom.css',
@@ -45,21 +42,8 @@ const config: Config = {
 
   themeConfig: {
     colorMode: {
+      disableSwitch: true,
       respectPrefersColorScheme: true,
-    },
-    navbar: {
-      title: 'Nicole Kitagawa',
-      items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'samplesSidebar',
-          position: 'left',
-          label: 'Writing samples',
-        },
-        {to: '/#skills', label: 'Skills', position: 'left'},
-        {href: RESUME, label: 'Resume', position: 'left'},
-        {href: 'mailto:nicole27nguyen@gmail.com', label: 'Contact', position: 'right'},
-      ],
     },
     footer: {
       style: 'light',
@@ -67,13 +51,16 @@ const config: Config = {
         {
           title: 'Portfolio',
           items: [
-            {label: 'Writing samples', to: '/samples'},
+            {label: 'Writing samples', to: '/#samples'},
             {label: 'Resume', href: RESUME},
           ],
         },
         {
           title: 'Contact',
-          items: [{label: 'nicole27nguyen@gmail.com', href: 'mailto:nicole27nguyen@gmail.com'}],
+          items: [
+            {label: 'nicole27nguyen@gmail.com', href: 'mailto:nicole27nguyen@gmail.com'},
+            {label: 'LinkedIn', href: 'https://www.linkedin.com/in/nicole27nguyen/'},
+          ],
         },
       ],
       copyright: `© ${new Date().getFullYear()} Nicole Kitagawa. Built with Docusaurus.`,

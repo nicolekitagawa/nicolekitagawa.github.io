@@ -5,18 +5,18 @@
   margin: 1.5rem 0;
 }
 .card {
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--site-border);
   border-radius: 12px;
   padding: 1.25rem 1.25rem 0.5rem;
   background: var(--ifm-background-surface-color);
 }
 .type {
   margin-bottom: 0.25rem;
-  color: var(--ifm-color-primary);
+  color: var(--site-accent);
 }
 .blurb {
   font-size: 0.9rem;
-  color: var(--ifm-color-emphasis-700);
+  color: var(--site-muted);
   margin-bottom: 0.75rem;
 }
 .list {
@@ -27,5 +27,5 @@
 }
 .note {
   font-size: 0.85rem;
-  color: var(--ifm-color-emphasis-600);
+  color: var(--site-muted);
 }

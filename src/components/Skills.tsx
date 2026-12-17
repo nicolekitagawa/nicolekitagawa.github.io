@@ -21,10 +21,23 @@ export default function Skills(): React.JSX.Element {
             {skill.highlights.map((h) => (
               <li key={h.text}>
                 <span className={styles.company}>{h.company}</span>
-                {h.href ? <Link href={h.href}>{h.text}</Link> : h.text}
+                {h.text}
               </li>
             ))}
           </ul>
+          {skill.samples && (
+            <details className={styles.samples}>
+              <summary>See related writing samples</summary>
+              <ul className={styles.highlights}>
+                {skill.samples.map((sample) => (
+                  <li key={sample.href}>
+                    <span className={styles.company}>{sample.company}</span>
+                    <Link href={sample.href}>{sample.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
         </section>
       ))}
     </div>
