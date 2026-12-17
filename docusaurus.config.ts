@@ -41,8 +41,9 @@ const config: Config = {
   themeConfig: {
     image: 'img/social-card.png',
     colorMode: {
+      defaultMode: 'light',
       disableSwitch: true,
-      respectPrefersColorScheme: true,
+      respectPrefersColorScheme: false,
     },
     footer: {
       style: 'light',
