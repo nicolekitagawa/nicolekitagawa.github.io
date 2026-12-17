@@ -11,7 +11,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: url('/img/banner.svg') no-repeat right center / auto 100%;
+  background: url('/img/banner.webp') no-repeat right center / auto 100%;
 }
 .hero > * {
   position: relative;

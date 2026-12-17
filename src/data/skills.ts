@@ -11,7 +11,7 @@ export type Skill = {
 const SAMPLE = {
   gleanTau: 'https://docs.glean.com/user-guide/glean-tau/',
   supportedLlms: 'https://docs.glean.com/administration/llms',
-  accessToken: 'https://drive.google.com/file/d/1QlhX0V-HeSmLrqKChHhHWoB3MByuuGvD/view',
+  accessToken: 'pathname:///pdf/Generate_an_Access_Token.pdf',
   secrets: 'https://drive.google.com/file/d/1yWl_tBZUqyXAEF_r7KxuG0EEGeKhunGF/view',
   istio: 'https://drive.google.com/file/d/1ru1eyjt61v9DI426dulWnBr-q0jB-ouV/view',
   secureGateway: 'https://drive.google.com/file/d/1u7ov7HIxyIpv2l8Qt64gDAOppcbNFa-s/view',

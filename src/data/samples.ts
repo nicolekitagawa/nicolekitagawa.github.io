@@ -14,7 +14,7 @@ export const featuredSamples: FeaturedSample[] = [
     title: 'Generate an Access Token',
     company: 'C3 AI',
     context: 'A task topic that shows developers how to register an OAuth client, request a token, and call the API with it.',
-    href: 'https://drive.google.com/file/d/1QlhX0V-HeSmLrqKChHhHWoB3MByuuGvD/view',
+    href: 'pathname:///pdf/Generate_an_Access_Token.pdf',
   },
   {
     title: 'Create an external lookup',
@@ -29,7 +29,7 @@ export const sampleGroups: SampleGroup[] = [
     type: 'Task',
     blurb: 'Step-by-step procedures for setup, access, and deployment.',
     items: [
-      {title: 'Generate an Access Token', href: 'https://drive.google.com/file/d/1QlhX0V-HeSmLrqKChHhHWoB3MByuuGvD/view'},
+      {title: 'Generate an Access Token', href: 'pathname:///pdf/Generate_an_Access_Token.pdf'},
       {title: 'Install and Set Up Istio for C3 Agentic AI Platform', href: 'https://drive.google.com/file/d/1ru1eyjt61v9DI426dulWnBr-q0jB-ouV/view'},
       {title: 'Create Secrets for Installation and Deployment', href: 'https://drive.google.com/file/d/1yWl_tBZUqyXAEF_r7KxuG0EEGeKhunGF/view'},
       {title: 'Specify a KV Store', href: 'https://drive.google.com/file/d/1nQ0h61EfB0gXbDtZLFx9SzZg3GFwaGRD/view'},
