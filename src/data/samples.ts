@@ -52,13 +52,6 @@ export const sampleGroups: SampleGroup[] = [
     ],
   },
   {
-    type: 'Concept',
-    blurb: 'Explanations of how and why a system works.',
-    items: [
-      {title: 'About the Splunk Secure Gateway security process', href: 'https://drive.google.com/file/d/1u7ov7HIxyIpv2l8Qt64gDAOppcbNFa-s/view'},
-    ],
-  },
-  {
     type: 'Reference',
     blurb: 'In-product reference for dashboards and UI features.',
     items: [

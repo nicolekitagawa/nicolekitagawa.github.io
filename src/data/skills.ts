@@ -14,7 +14,6 @@ const SAMPLE = {
   accessToken: 'pathname:///pdf/Generate_an_Access_Token.pdf',
   secrets: 'https://drive.google.com/file/d/1yWl_tBZUqyXAEF_r7KxuG0EEGeKhunGF/view',
   istio: 'https://drive.google.com/file/d/1ru1eyjt61v9DI426dulWnBr-q0jB-ouV/view',
-  secureGateway: 'https://drive.google.com/file/d/1u7ov7HIxyIpv2l8Qt64gDAOppcbNFa-s/view',
   externalLookup: 'https://dev.splunk.com/enterprise/tutorials/module_externallookup/',
   workload: 'https://drive.google.com/file/d/1Nz9gXeN1VpdHGOAkghhRcpWbs51M37Hz/view',
   health: 'https://drive.google.com/file/d/1AgJehKxO2RQ9DF27ZppanAuwCC0JyHOX/view',
@@ -102,7 +101,6 @@ export const skills: Skill[] = [
       {company: 'C3 AI', title: 'Generate an Access Token', href: SAMPLE.accessToken},
       {company: 'C3 AI', title: 'Install and Set Up Istio for C3 Agentic AI Platform', href: SAMPLE.istio},
       {company: 'C3 AI', title: 'Create Secrets for Installation and Deployment', href: SAMPLE.secrets},
-      {company: 'Splunk', title: 'About the Splunk Secure Gateway security process', href: SAMPLE.secureGateway},
     ],
   },
   {
