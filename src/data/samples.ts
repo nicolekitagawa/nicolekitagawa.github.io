@@ -20,10 +20,10 @@ export const featuredSamples: FeaturedSample[] = [
     href: 'pathname:///pdf/Generate_an_Access_Token.pdf',
   },
   {
-    title: 'Create an external lookup',
+    title: 'Connect Splunk Edge Hub OS to External Sensors Using MQTT',
     company: 'Splunk',
-    context: 'A step-by-step developer tutorial on extending Splunk Enterprise apps with a custom Python script.',
-    href: 'https://dev.splunk.com/enterprise/tutorials/module_externallookup/',
+    context: 'An IoT integration topic that shows users how to connect an external sensor with the MQTT protocol and parse its data into Splunk metrics.',
+    href: 'pathname:///pdf/Connect_Edge_Hub_to_External_Sensors_Using_MQTT.pdf',
   },
 ];
 
@@ -37,6 +37,7 @@ export const sampleGroups: SampleGroup[] = [
       {title: 'Create Secrets for Installation and Deployment', href: 'https://drive.google.com/file/d/1yWl_tBZUqyXAEF_r7KxuG0EEGeKhunGF/view'},
       {title: 'Specify a KV Store', href: 'https://drive.google.com/file/d/1nQ0h61EfB0gXbDtZLFx9SzZg3GFwaGRD/view'},
       {title: 'Add Access Controls to a Type Using AclEnabled', href: 'pathname:///pdf/Add_Access_Controls_Using_AclEnabled.pdf'},
+      {title: 'Connect Splunk Edge Hub OS to External Sensors Using MQTT', href: 'pathname:///pdf/Connect_Edge_Hub_to_External_Sensors_Using_MQTT.pdf'},
     ],
   },
   {

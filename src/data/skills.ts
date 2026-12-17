@@ -19,6 +19,7 @@ const SAMPLE = {
   health: 'https://drive.google.com/file/d/1AgJehKxO2RQ9DF27ZppanAuwCC0JyHOX/view',
   kvStore: 'https://drive.google.com/file/d/1nQ0h61EfB0gXbDtZLFx9SzZg3GFwaGRD/view',
   accessControls: 'pathname:///pdf/Add_Access_Controls_Using_AclEnabled.pdf',
+  mqtt: 'pathname:///pdf/Connect_Edge_Hub_to_External_Sensors_Using_MQTT.pdf',
   helm: 'https://drive.google.com/file/d/1Af5uxF-EVskHv0BamkkSWE4gGaMIbBC7/view',
 };
 
@@ -33,6 +34,7 @@ export const skills: Skill[] = [
     ],
     samples: [
       {company: 'Splunk', title: 'Create an external lookup', href: SAMPLE.externalLookup},
+      {company: 'Splunk', title: 'Connect Splunk Edge Hub OS to External Sensors Using MQTT', href: SAMPLE.mqtt},
       {company: 'C3 AI', title: 'Generate an Access Token', href: SAMPLE.accessToken},
       {company: 'C3 AI', title: 'Specify a KV Store', href: SAMPLE.kvStore},
       {company: 'C3 AI', title: 'Add Access Controls to a Type Using AclEnabled', href: SAMPLE.accessControls},
