@@ -58,7 +58,6 @@ const config: Config = {
         {
           title: 'Contact',
           items: [
-            {label: 'nicole27nguyen@gmail.com', href: 'mailto:nicole27nguyen@gmail.com'},
             {label: 'LinkedIn', href: 'https://www.linkedin.com/in/nicole27nguyen/'},
           ],
         },

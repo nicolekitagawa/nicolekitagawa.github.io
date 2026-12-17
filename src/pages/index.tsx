@@ -43,8 +43,7 @@ export default function Home(): React.JSX.Element {
             Contact me
           </Heading>
           <p>
-            Email me at <Link href="mailto:nicole27nguyen@gmail.com">nicole27nguyen@gmail.com</Link> or
-            connect with me on <Link href="https://www.linkedin.com/in/nicole27nguyen/">LinkedIn</Link>.
+            Connect with me on <Link href="https://www.linkedin.com/in/nicole27nguyen/">LinkedIn</Link>.
           </p>
         </main>
       </div>

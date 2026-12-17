@@ -2,7 +2,7 @@ export type Job = {company: string; title: string; dates: string; points: string
 export type SkillGroup = {label: string; items: string};
 
 export const summary =
-  "I'm a senior technical writer with 8+ years writing documentation and UI text and shaping product features for enterprise software. Work spans API references, developer guides, admin guides, and in-product help. I currently own documentation for Glean's flagship AI harness. I previously wrote for developers at C3 AI and spent nearly seven years at Splunk (a Cisco company), rising from Technical Writer to Senior Staff Technical Writer.";
+  "I'm a senior technical writer with 8+ years writing documentation and UI text and shaping product features for enterprise software. My work spans API references, developer guides, admin guides, and in-product help. I currently own documentation for Glean's flagship AI harness. I previously wrote for developers at C3 AI and spent nearly seven years at Splunk (a Cisco company), rising from Technical Writer to Senior Staff Technical Writer.";
 
 export const jobs: Job[] = [
   {
