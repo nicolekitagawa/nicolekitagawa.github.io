@@ -33,6 +33,7 @@ export const sampleGroups: SampleGroup[] = [
       {title: 'Install and Set Up Istio for C3 Agentic AI Platform', href: 'https://drive.google.com/file/d/1ru1eyjt61v9DI426dulWnBr-q0jB-ouV/view'},
       {title: 'Create Secrets for Installation and Deployment', href: 'https://drive.google.com/file/d/1yWl_tBZUqyXAEF_r7KxuG0EEGeKhunGF/view'},
       {title: 'Specify a KV Store', href: 'https://drive.google.com/file/d/1nQ0h61EfB0gXbDtZLFx9SzZg3GFwaGRD/view'},
+      {title: 'Add Access Controls to a Type Using AclEnabled', href: 'pathname:///pdf/Add_Access_Controls_Using_AclEnabled.pdf'},
     ],
   },
   {
