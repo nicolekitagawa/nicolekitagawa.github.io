@@ -1,7 +1,7 @@
 export type Sample = {title: string; href: string; note?: string};
 export type SampleGroup = {type: string; blurb: string; items: Sample[]};
 
-export type FeaturedSample = {title: string; company: string; context: string; href: string};
+export type FeaturedSample = {title: string; company: string; context: string; href: string; more?: Sample[]};
 
 export const featuredSamples: FeaturedSample[] = [
   {
@@ -9,6 +9,9 @@ export const featuredSamples: FeaturedSample[] = [
     company: 'Glean',
     context: "Introduces Glean's flagship AI harness. I own the entire Glean Tau doc set, from private beta through GA.",
     href: 'https://docs.glean.com/user-guide/glean-tau/',
+    more: [
+      {title: 'Get started for engineering users', href: 'https://docs.glean.com/user-guide/glean-tau/engineering-users'},
+    ],
   },
   {
     title: 'Generate an Access Token',

@@ -15,6 +15,18 @@ export default function SampleList(): React.JSX.Element {
               <Link href={sample.href}>{sample.title}</Link>
             </h4>
             <p>{sample.context}</p>
+            {sample.more && (
+              <div className={styles.more}>
+                <p className={styles.moreLabel}>More from this doc set</p>
+                <ul>
+                  {sample.more.map((item) => (
+                    <li key={item.href}>
+                      <Link href={item.href}>{item.title}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <svg className={styles.arrow} viewBox="0 0 24 24" aria-hidden="true">
               <path d="M7 17 17 7M8 7h9v9" />
             </svg>
