@@ -29,10 +29,57 @@
   margin-top: 0.85rem;
 }
 .featured {
+  position: relative;
   border-top: 4px solid var(--ifm-color-primary);
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+/* Stretch the title's link over the whole card. */
+.featuredTitle a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.featuredTitle a:focus-visible {
+  outline: none;
+}
+.featured:focus-within:has(a:focus-visible) {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+}
+.arrow {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+  transition: transform 0.15s;
+}
+@media (hover: hover) {
+  .featured:hover {
+    border-color: var(--ifm-color-primary);
+    box-shadow: 0 6px 18px rgba(46, 42, 36, 0.14);
+  }
+  .featured:hover .featuredTitle a {
+    text-decoration: underline;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .featured:hover {
+    transform: translateY(-3px);
+  }
+  .featured:hover .arrow {
+    transform: translate(2px, -2px);
+  }
 }
 .featuredTitle {
   margin-bottom: 0.4rem;
+  padding-right: 1.5rem;
   font-size: 1.2rem;
 }
 .company {
