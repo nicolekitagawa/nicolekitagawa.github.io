@@ -47,6 +47,13 @@ html[data-theme='dark'] {
   --site-chip-text: #e0e2a4;
 }
 
+/* Canvas weave behind the page. The tile is 960px, shown at 320px so it stays sharp on high-resolution screens. */
+@media screen {
+  html[data-theme='light'] {
+    background: var(--ifm-background-color) url('/img/canvas.webp') 0 0 / 320px 320px;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
